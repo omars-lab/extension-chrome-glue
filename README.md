@@ -1,6 +1,9 @@
 Glue Redirector Chrome Extension
 =====================
 
+> **This extension is no longer developed here (2026-12-23).** A new version is being written
+> from scratch in a separate repository. This repository stays as it is, under its licence.
+
 # Changelog
 * 2025-02-15 Started with [this chrome extension](https://github.com/bendavis78/chrome-extension-redirector/tree/master)
 * 2025-02-15 Updated it to leverage [google's redirection rules](https://developer.chrome.com/docs/extensions/reference/api/declarativeNetRequest)
